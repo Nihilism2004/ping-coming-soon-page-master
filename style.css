@@ -1,0 +1,119 @@
+@font-face {
+    font-family:'light' ;
+    src: url(media/Barlow-ExtraLight.ttf);
+}
+@font-face {
+    font-family:'bold';
+    src: url(media/Barlow-Bold.ttf);
+}
+body
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    margin: 0%;
+    padding: 0%;
+}
+#d4
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    flex-direction: column;
+}
+#d5
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    width: 400px;
+}
+#img1
+{
+    width: 60px;
+    height: 20px;
+}
+h2
+{
+    display: flex;
+    font-family: "light";
+    font-weight: 100;
+    font-size: xx-large;
+    padding-bottom: 0%;
+    margin-bottom: 0%;
+}
+h1
+{
+    font-family: 'bold';
+    margin-left: 10px;
+    margin-top: 30px;
+    padding-bottom: 0%;
+    margin-bottom: 0%;
+}
+#img2
+{
+    width: 400px;
+    height: 300px;
+}
+#p1
+{
+    font-family:'light';
+    font-weight:600;
+    margin-top: 10px;
+}
+input
+{
+    margin-top: 10px;
+        width: 250px;
+        height: 30px;
+        border: 1px solid rgba(0, 0, 0, 0.1);
+        border-radius: 30px;
+        padding-left: 20px;
+}
+button
+{
+    background-color: rgb(77, 123, 243);
+    color: white;
+    width: 100px;
+    height: 30px;
+    border: 1px solid rgb(77, 123, 243);
+    border-radius: 30px;
+}
+#d2
+{
+    margin-top: 50px;
+}
+#p2
+{
+    color: red;
+    font-size: xx-small;
+    display: none;
+
+}
+#i , #t
+{
+    width: 20px;
+    height: 20px;
+    margin-left: 20px;
+}
+#f
+{
+    width: 20px;
+    height: 20px;
+}
+#d3
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#p3
+{
+    justify-content: center;
+    display: flex;
+    font-size: x-small;   
+}
